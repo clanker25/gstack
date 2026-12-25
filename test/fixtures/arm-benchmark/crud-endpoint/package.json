@@ -1,0 +1,7 @@
+{
+  "name": "notes-api",
+  "private": false,
+  "scripts": {
+    "test": "node run-tests.js"
+  }
+}

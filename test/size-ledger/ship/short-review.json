@@ -1,0 +1,4 @@
+{
+  "bytes": -9465,
+  "why": "Step 9.2.1 runs only the plan's checks; exploratory QA, the retired reviewers' prompts and the 3-question control are gone"
+}
